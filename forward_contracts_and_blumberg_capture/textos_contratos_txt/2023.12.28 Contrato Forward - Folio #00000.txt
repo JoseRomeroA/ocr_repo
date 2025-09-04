@@ -1,0 +1,84 @@
+
+--- Página 1 ---
+BANCO = [ENTIDAD FINANCIERA]
+Folio [NÚMERO OCULTO]
+CONTRATO DE COMPRAVENTA Y ARBITRAJE A FUTURO DE MONEDA EXTRANJERA
+En [CIUDAD], a [FECHA], entre [ENTIDAD FINANCIERA], Rut [OCULTO],
+debidamente representada por la(s) persona(s) que suscribe(n) al final, todos domiciliados en
+esta ciudad, [DIRECCIÓN OCULTA], por una parte y por la otra, [EMPRESA], RUT [OCULTO],
+debidamente representado por la(s) persona(s) que suscriben y se individualizan al final, todos
+domiciliados en esta ciudad, [DIRECCIÓN OCULTA], se ha convenido el Contrato Forward que
+más adelante se indica, el cual se regirá por las Condiciones Generales de Contratos de
+Derivados en el Mercado Local suscrito entre ambas partes con fecha [FECHA], documento que,
+para todos los efectos, se entiende formar parte integrante del presente instrumento:
+
+Definiciones:
+a) Por MONTO CONTRATADO se entiende la cantidad de Moneda Extranjera objeto de venta.
+b) Por PRECIO PACTADO se entiende la cantidad en moneda nacional o extranjera fijada por las partes.
+c) Por PRECIO REFERENCIAL DE MERCADO se entiende el valor determinado por el tipo de cambio vigente.
+d) [Texto legal sin cambios].
+
+Página 1
+
+--- Página 2 ---
+[ENTIDAD FINANCIERA]
+Folio [NÚMERO OCULTO]
+
+II. Condiciones Financieras:
+
+Tipo de transacción: COMPRA/VENTA
+
+Fecha de Pago: [FECHA OCULTA]
+
+Vendedor: [EMPRESA]
+
+Comprador: [ENTIDAD FINANCIERA]
+
+Modalidad de Cumplimiento: Compensación
+
+Moneda Extranjera: DÓLAR AMERICANO
+
+Monto Contratado: [OCULTO]
+
+Tipo de Cambio Contrato: [OCULTO]
+
+Paridad de Contrato: N/A
+
+Precio Pactado: [OCULTO]
+
+Tipo Cambio Referencial: DÓLAR OBSERVADO USD/CLP
+
+Paridad Referencial: N/A
+
+Bancos de Referencia: N/A
+
+Garantías: N/A
+
+Forma de Pago
+a) Moneda Nacional: [OCULTO]
+b) Moneda Extranjera: [OCULTO]
+
+Lugar de Cumplimiento: [CIUDAD]
+
+Página 2
+
+--- Página 3 ---
+[ENTIDAD FINANCIERA]
+Folio [NÚMERO OCULTO]
+
+III. Obligaciones de las Partes:
+[Texto legal sin cambios].
+
+IV. Cumplimiento:
+[Texto legal sin cambios].
+
+V. Ejemplares:
+El presente contrato se firma en dos ejemplares de idéntico tenor y fecha.
+
+pp. [ENTIDAD FINANCIERA] pp. [EMPRESA]
+Nombre: [OCULTO] Nombre: [OCULTO]
+Rut: [OCULTO] Rut: [OCULTO]
+Nombre: [OCULTO] Nombre: [OCULTO]
+Rut: [OCULTO] Rut: [OCULTO]
+
+Página 3

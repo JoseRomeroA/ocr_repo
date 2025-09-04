@@ -1,0 +1,24 @@
+[
+  {
+    "archivo": "2023.12.28 Contrato Forward DEMO - Folio 0000.pdf",
+    "pagina": 2,
+    "tipo_de_transaccion": "COMPRA/VENTA",
+    "fecha_de_vencimiento": "[FECHA FICTICIA]",
+    "vendedor": "[EMPRESA DEMO]",
+    "comprador": "[BANCO DEMO]",
+    "modalidad_de_cumplimiento": "Compensación",
+    "moneda_extranjera": "DOLAR AMERICANO",
+    "monto_contratado": "USD 50.000,00",
+    "tipo_de_cambio_de_contrato": "900 CLP por USD 1,00",
+    "paridad_de_contrato": null,
+    "precio_pactado": "$45.000.000",
+    "tipo_de_cambio_de_referencia": "DOLAR OBSERVADO USD/CLP",
+    "paridad_de_referencia": null,
+    "bancos_de_referencia": null,
+    "garantias": null,
+    "forma_de_pago_moneda_nacional": "CTA. CTE. HOY",
+    "forma_de_pago_moneda_extranjera": null,
+    "lugar_de_cumplimiento": "[CIUDAD DEMO]",
+    "obligaciones_de_las_partes": "[INFORMACION FICTICIA]"
+  }
+]
